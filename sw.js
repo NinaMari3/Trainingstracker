@@ -1,4 +1,4 @@
-const CACHE = "tracker-mwwdtohi";
+const CACHE = "tracker-mx63dbjd";
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./manifest.webmanifest", "./icon-192.png"])).catch(() => {}));
   self.skipWaiting();
